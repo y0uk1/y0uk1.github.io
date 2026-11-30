@@ -2,7 +2,7 @@ main:
   - title: "Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode"
     url: https://arxiv.org/abs/2611.35634
     authors: <strong>Yuki Ueno</strong>, Zhuojun Jiang, Chris Bryan
-    conference_short: IUI
+    conference_short: IUI 2027
     conference: ACM IUI, 2027.
     image: ./images/publications/ueno2027augmentedalgo.png
     notes:
@@ -10,7 +10,7 @@ main:
   - title: "ChartRevive: Reconstructing Data Visualizations from Chart Images Using MLLM"
     url: https://arxiv.org/abs/2609.27146
     authors: <strong>Yuki Ueno</strong>, Aditeya Pandey
-    conference_short: VIS Workshop
+    conference_short: VIS 2026 Workshop
     conference: VIS × GenAI Workshop, IEEE VIS, 2026.
     image: ./images/publications/ueno2026chartrevive.png
     notes:
@@ -19,7 +19,7 @@ main:
   - title: "VisCanvas: A Node-Based Interface for Exploratory Visualization Authoring with LLMs"
     url: https://arxiv.org/abs/2607.21886
     authors: <strong>Yuki Ueno</strong>, Bretho Danzy III, Zhuojun Jiang, Chris Bryan
-    conference_short: VIS
+    conference_short: VIS 2026
     conference: IEEE VIS, 2026.
     image: ./images/publications/ueno2026viscanvas.png
     notes:
@@ -28,7 +28,7 @@ main:
   - title: "Harnessing LLMs Without Surrendering Control: Delegation Boundaries in Visual Data Storytelling Authoring"
     url: https://arxiv.org/abs/2609.25700
     authors: Zhuojun Jiang, <strong>Yuki Ueno</strong>, Chris Bryan
-    conference_short: VIS Shortpaper
+    conference_short: VIS 2026 Shortpaper
     conference: IEEE VIS Shortpaper, 2026.
     image: ./images/publications/jiang2026harnessing.png
     notes:
@@ -46,7 +46,7 @@ main:
   - title: "VisAider: AI-assisted context-aware visualization support for data presentations"
     url: https://arxiv.org/abs/2510.14247
     authors: Kentaro Takahira, <strong>Yuki Ueno</strong>
-    conference_short: VIS Workshop
+    conference_short: VIS 2025 Workshop
     conference: MERCADO Workshop, IEEE VIS, 2025.
     image: ./images/publications/takahira2025visaider.png
     notes:
@@ -64,7 +64,7 @@ main:
   - title: "User Evaluation of Group-in-a-Box Variants"
     url: https://ieeexplore.ieee.org/document/8781570
     authors: Nozomi Aoyama, Yosuke Onoue, <strong>Yuki Ueno</strong>, Hiroaki Natsukawa, Koji Koyamada
-    conference_short: PacificVis
+    conference_short: PacificVis 2019
     conference: IEEE Pacific Visualization Symposium (PacificVis), 2019.
     image: ./images/publications/vis_eval_1.png
     pdf: ./files/publications/aoyama2019user.pdf
