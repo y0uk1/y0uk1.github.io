@@ -1,4 +1,12 @@
 main:
+  - title: "Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode"
+    url: https://arxiv.org/abs/2611.35634
+    authors: <strong>Yuki Ueno</strong>, Zhuojun Jiang, Chris Bryan
+    conference_short: IUI
+    conference: ACM IUI, 2027.
+    image: ./images/publications/ueno2027augmentedalgo.png
+    notes:
+    pdf: ./files/publications/ueno2027augmentedalgo.pdf
   - title: "ChartRevive: Reconstructing Data Visualizations from Chart Images Using MLLM"
     url: https://arxiv.org/abs/2609.27146
     authors: <strong>Yuki Ueno</strong>, Aditeya Pandey
